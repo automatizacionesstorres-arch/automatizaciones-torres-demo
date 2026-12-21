@@ -1,5 +1,7 @@
 # Automatizaciones Torres
 
+Este portafolio público pertenece a [Automatizaciones Torres](https://github.com/automatizacionesstorres-arch). Su [repositorio oficial](https://github.com/automatizacionesstorres-arch/automatizaciones-torres-demo) reúne demostraciones con datos ficticios. El equipo prepara los desarrollos en el entorno privado de AT y conserva propuestas, grabaciones, archivos de clientes y evidencia en sus sistemas comerciales de acceso restringido.
+
 **9 desarrollos destacados · 6 laboratorios funcionales · Español / English**
 
 Sistemas que conectan la entrada de un caso con sus reglas, decisiones, excepciones y siguiente paso. Cada desarrollo explica qué se construyó y permite recorrer una muestra independiente con datos ficticios.
