@@ -1,82 +1,72 @@
 # Automatizaciones Torres
 
-Este portafolio público pertenece a [Automatizaciones Torres](https://github.com/automatizacionesstorres-arch). Su [repositorio oficial](https://github.com/automatizacionesstorres-arch/automatizaciones-torres-demo) reúne demostraciones con datos ficticios. El equipo prepara los desarrollos en el entorno privado de AT y conserva propuestas, grabaciones, archivos de clientes y evidencia en sus sistemas comerciales de acceso restringido.
+[Portafolio en español](https://automatizacionestorres.com/desarrollos) · [Portfolio in English](https://automatizacionestorres.com/en/developments) · [English guide](#english-guide)
 
-**9 desarrollos destacados · 6 laboratorios funcionales · Español / English**
+Una familia pagó la mensualidad y el colegio aún la ve pendiente. ¿Cómo identificar el abono sin volver a cobrar? Ese es uno de los doce recorridos de [Automatizaciones Torres](https://github.com/automatizacionesstorres-arch). En cada uno puedes avanzar paso a paso, pausar la animación y ver qué resuelve el software y cuándo interviene una persona.
 
-Sistemas que conectan la entrada de un caso con sus reglas, decisiones, excepciones y siguiente paso. Cada desarrollo explica qué se construyó y permite recorrer una muestra independiente con datos ficticios.
+**Para explorar el portafolio actual**, abre cualquiera de los enlaces de la tabla. **Para ejecutar los ejemplos de este repositorio**, ve a la [edición local](#edición-local). El código disponible aquí corresponde a una edición anterior.
 
-[Explorar los desarrollos](https://demo.automatizacionestorres.com) · [Explore in English](https://demo.automatizacionestorres.com/en) · [Automatizaciones Torres](https://automatizacionestorres.com)
+## Doce recorridos
 
-![Interfaz de demostración de pedidos con datos ficticios](dist/assets/v38/cases/order-operations-es.webp)
+Las escenas recrean el trabajo con datos ficticios. El estado indica hasta dónde llegó el proyecto original. Hay experiencias previas de integrantes del equipo, herramientas propias y desarrollos en curso. Varios recorridos pueden pertenecer a la misma operación.
 
-## Desarrollos destacados
+| Español | English | Qué se decide | Estado del proyecto |
+|---|---|---|---|
+| [Pagos con Bancolombia](https://demo.automatizacionestorres.com/conciliacion-y-pagos) | [School payments](https://demo.automatizacionestorres.com/en/banking-and-payments) | Si faltan datos para identificar un abono, se vuelve a comparar al día siguiente sin repetir el cobro. | Experiencia previa del equipo, integrada después al producto. |
+| [Cierre de facturación](https://demo.automatizacionestorres.com/cierre-de-facturacion) | [Month-end billing](https://demo.automatizacionestorres.com/en/billing-reconciliation) | El equipo compara los cobros con las facturas y revisa cuáles faltan o tienen un valor distinto. | En uso en una operación regional. |
+| [Facturas con IA](https://demo.automatizacionestorres.com/facturas-y-revision) | [AI-assisted invoice review](https://demo.automatizacionestorres.com/en/invoice-workflow) | La IA lee la factura del correo. Una persona comprueba los anticipos y el saldo antes de pagar. | Herramienta desarrollada para cuentas por pagar. |
+| [Pedidos desde Slack](https://demo.automatizacionestorres.com/pedidos) | [Orders from Slack](https://demo.automatizacionestorres.com/en/order-operations) | Si se repite una solicitud, el equipo comprueba si ya existe el pedido antes de crearlo otra vez. | Implementado en distribución. |
+| [Portal mayorista](https://demo.automatizacionestorres.com/portal-de-pedidos) | [Wholesale orders](https://demo.automatizacionestorres.com/en/customer-order-portal) | Bodega espera la confirmación del pago en QuickBooks para preparar el despacho. | Portal publicado. |
+| [Seguimiento de envíos](https://demo.automatizacionestorres.com/operacion-multicanal) | [Missing tracking numbers](https://demo.automatizacionestorres.com/en/multichannel-operations) | Si falta la guía de envío, el equipo rastrea en qué punto se detuvo la actualización. | En uso en comercio electrónico. |
+| [Reposición de inventario](https://demo.automatizacionestorres.com/compras-e-inventario) | [When to reorder](https://demo.automatizacionestorres.com/en/inventory-planning) | Compras compara cuánto durarán las existencias con la fecha prevista de la siguiente entrega. | Inventario y compras en uso. La parte financiera sigue en desarrollo. |
+| [Tienda en línea](https://demo.automatizacionestorres.com/tienda-y-operacion) | [From checkout to delivery](https://demo.automatizacionestorres.com/en/commerce-operations) | El equipo comprueba la transferencia y prepara la versión del producto que eligió el comprador. | Tienda publicada. |
+| [Saldo de cada viaje](https://demo.automatizacionestorres.com/transporte-y-liquidacion) | [Trip balances](https://demo.automatizacionestorres.com/en/transport-settlement) | El responsable descuenta los anticipos y revisa qué comprobante falta para autorizar el saldo. | En desarrollo y validación. |
+| [Pedidos pendientes](https://demo.automatizacionestorres.com/tableros-operativos) | [Open orders by owner](https://demo.automatizacionestorres.com/en/operational-dashboards) | El tablero muestra quién atiende cada pedido y qué le falta para avanzar. | Herramienta desarrollada por el equipo. |
+| [Corrección de informes](https://demo.automatizacionestorres.com/expedientes) | [Report corrections](https://demo.automatizacionestorres.com/en/document-review) | Pidieron abril y llegó mayo. El revisor conserva ambos archivos y solo puede aprobar la corrección vigente. | Demostración funcional. |
+| [Órbita, asistente de IA](https://demo.automatizacionestorres.com/asistente-de-ia) | [Órbita, our AI assistant](https://demo.automatizacionestorres.com/en/ai-assistant) | Órbita pregunta qué quieres cambiar y prepara un resumen. Tú lo revisas y decides si lo compartes. | Asistente disponible en la web de AT. |
 
-Las fichas distinguen siete casos con funcionalidad desarrollada, un prototipo funcional y una tesis de producto con plan de validación. El contador representa casos de trabajo, no nueve clientes. Algunos módulos comparten una plataforma o un ecosistema de pedidos.
+Los ejemplos se pueden recorrer sin hacer pagos, despachar pedidos ni enviar documentos. Si ajustas la calculadora, obtendrás una estimación a partir de tus tiempos y tu volumen de trabajo. El valor equivalente del tiempo no garantiza un ahorro de dinero.
 
-| Caso | Recorrido y estado del trabajo |
-|---|---|
-| [Expedientes](https://demo.automatizacionestorres.com/expedientes) | Aplicación funcional. Revisión de una versión vigente, aceptación, cierre y reapertura con historia. |
-| [Consistencia documental](https://demo.automatizacionestorres.com/revision-documental) | Módulo funcional. Identidad, periodo y legibilidad antes de revisión humana. |
-| [Operación de pedidos](https://demo.automatizacionestorres.com/pedidos) | Aplicación operativa. Intento incierto, consulta de recibo y repetición sin duplicar la operación. |
-| [Portal de pedidos](https://demo.automatizacionestorres.com/portal-de-pedidos) | Portal funcional. Solicitud del cliente y resolución sobre la revisión vigente, con control de acceso simulado. |
-| [Tienda y operación](https://demo.automatizacionestorres.com/tienda-y-operacion) | Tienda funcional publicada. Reporte del comprador, revisión administrativa y preparación separados. |
-| [Transporte y liquidación](https://demo.automatizacionestorres.com/transporte-y-liquidacion) | Prototipo funcional y diseño operativo. Revisión de un viaje antes de su liquidación. |
-| [Producto financiero operativo](https://demo.automatizacionestorres.com/producto-financiero-operativo) | Tesis de producto y validación documentadas. Revisar reglas y alcance antes de construir una plataforma extensa. |
-| [Operación comercial](https://demo.automatizacionestorres.com/operacion-comercial) | Sistema propio implementado. Fuente, canal, historial, supresión y aprobación conservan estados diferentes. |
-| [Recepción de casos](https://demo.automatizacionestorres.com/recepcion-de-casos) | Recepción funcional publicada. Revisión de una versión e intento con recibo antes de repetir. |
+## Edición local
 
-Las interacciones de este repositorio son reconstrucciones locales e independientes. No incluyen documentos, nombres, contactos o conexiones de clientes. Una muestra no activa servicios productivos, mueve inventario, confirma dinero, envía correos, crea citas o acredita resultados comerciales. Las cantidades son ficticias y las propuestas de medición no son ahorros o ROI observados.
+La carpeta `dist` conserva **nueve casos y seis laboratorios** de una edición anterior. Incluye siete casos con funciones desarrolladas, un prototipo y una propuesta de producto con un plan de validación. Los laboratorios permiten cambiar datos de ejemplo para comprobar cómo se manejan los documentos corregidos, los cambios de pedido, las reservas de inventario, los equipos recibidos, los abonos y el seguimiento comercial.
 
-## Seis laboratorios de reglas
-
-Los modelos originales siguen disponibles en [/laboratorio](https://demo.automatizacionestorres.com/laboratorio) y [/en/lab](https://demo.automatizacionestorres.com/en/lab): expedientes, cambios de pedido, existencias y reservas, recepción de equipos, abonos y contexto comercial. Permiten cambiar entradas y observar límites, decisiones humanas e idempotencia.
-
-Hay **34 rutas ES/EN con HTML propio**, para abrir enlaces directos y recargar. Los enlaces anteriores con `?caso=packet&idioma=es` conservan compatibilidad y llevan al laboratorio correspondiente. La [guía de rutas y controles](docs/V38_DEVELOPMENTS.md) describe los nueve recorridos y sus excepciones. El [contrato de los seis modelos](docs/DEMONSTRATION.md) conserva su API y sus límites.
-
-## Ejecutar y comprobar
-
-Se requiere una versión moderna de Node.js. No hay dependencias que instalar para los modelos, la vista previa o las pruebas.
+Desde la raíz del repositorio, con una versión reciente de Node.js, inicia la vista previa. No necesitas instalar paquetes ni conectar servicios externos.
 
 ~~~sh
 node scripts/preview-v38.mjs 4199
 ~~~
 
-Abrir http://127.0.0.1:4199/. La carpeta `dist` incluye las rutas generadas, fuentes locales y recursos necesarios. Las simulaciones funcionan sin un backend, cuenta o servicio externo de IA. La ficha de un proceso se prepara localmente; editarla invalida la versión generada. Copiar o descargar la ficha no la envía a otra persona.
+Abre [la vista previa](http://127.0.0.1:4199/), [los laboratorios](http://127.0.0.1:4199/laboratorio) o [los laboratorios en inglés](http://127.0.0.1:4199/en/lab). Al editar una ficha debes volver a generarla. Copiarla o descargarla solo guarda una copia para ti.
+
+### Comprobación local
 
 ~~~sh
 node --test tests/*.test.mjs
 node scripts/validate-v38.mjs
 ~~~
 
-Son **69 pruebas** de reglas, roles, excepciones, estados, idempotencia, fichas y rutas. El validador adicional revisa las 34 páginas, sus recursos locales y el contrato CSP del consentimiento. Las pruebas automatizadas no sustituyen la revisión visual en un navegador. Para regenerar el HTML después de un cambio deliberado del catálogo o las rutas, ejecutar `node scripts/prepare-routes.mjs`.
+Las pruebas cubren reglas de negocio, permisos, excepciones y operaciones repetidas. El validador comprueba las 34 rutas de esta edición, sus archivos y las reglas de seguridad del aviso de consentimiento. Si modificas el catálogo local o sus rutas, regenera las páginas con `node scripts/prepare-routes.mjs` y repite las pruebas. Comprueba también la navegación en escritorio y móvil.
 
-## Privacidad y analítica opcional
+- [Guía de los nueve casos y sus rutas](docs/V38_DEVELOPMENTS.md)
+- [Reglas y límites de los seis laboratorios](docs/DEMONSTRATION.md)
+- [Inventario de archivos de la edición local](docs/PUBLIC_SOURCE_INVENTORY.json)
+- [Dossier histórico en español](portfolio-v36/dossier/Automatizaciones_Torres_Portafolio_ES.pdf) · [Previous English portfolio](portfolio-v36/dossier/Automatizaciones_Torres_Portafolio_EN.pdf)
 
-La publicación utiliza el ID público GA4 G-GGMRJRJKQF. El módulo sólo permite analítica en los dominios públicos HTTPS admitidos y después de aceptar expresamente. En localhost, otros hosts o sin consentimiento, las funciones siguen disponibles sin cargar Google ni enviar eventos. Rechazar o retirar el permiso mantiene las demostraciones operativas; las acciones anteriores no se acumulan para enviarlas después.
+### Privacidad
 
-El contrato permite únicamente eventos, rutas e identificadores públicos del catálogo incluidos en listas cerradas. No envía texto de formularios o fichas, correo, teléfono, empresa, documentos, valores del modelo ni identificadores operativos. No une GA4 con registros comerciales. Un clic de contacto indica intención de abrir un canal; no demuestra envío, lectura, respuesta o venta. La configuración del código por sí sola tampoco acredita recepción de eventos.
+Los ejemplos locales usan datos ficticios y funcionan sin acceder a sistemas de clientes. La fotografía de portada de esa edición es ilustrativa. La analítica está desactivada en la vista local. En los dominios públicos admitidos requiere consentimiento y excluye el texto de formularios, datos de contacto, documentos y valores introducidos en las simulaciones. Un clic en un canal de contacto solo indica que se intentó abrirlo.
 
-La fotografía de portada es ilustrativa y no representa al personal real. Las vistas de los casos muestran estas interfaces de demostración con datos ficticios. Las licencias OFL de las fuentes se conservan en [dist/assets/fonts](dist/assets/fonts).
+## English guide
 
-## Archivo visual anterior
+The table above links to twelve illustrated walkthroughs in Spanish and English. Follow a payment, order or report from the first request to the decision that needs a person. The examples use fictional data. The calculator estimates the value of staff time using the inputs you choose. Actual cash savings depend on your operation.
 
-Se conserva el dossier de una edición anterior del portafolio, con su clasificación original de seis demostraciones, una propuesta sectorial y dos sistemas propios. El catálogo interactivo anterior y el actual tienen alcances distintos; las fichas actuales de esta página son la referencia para los nueve desarrollos destacados.
+The school payment example draws on the team’s previous work. The billing, distribution, order tracking and inventory examples illustrate systems used in day-to-day operations. The wholesale portal and online store were published. The invoice review and dashboard tools were developed for their respective teams. Financial planning and trip settlement are still in development. The report review is a working demo. Órbita is available on AT’s website, where you can review your brief before sharing it.
 
-[Dossier anterior en español (PDF)](portfolio-v36/dossier/Automatizaciones_Torres_Portafolio_ES.pdf) · [Previous English portfolio (PDF)](portfolio-v36/dossier/Automatizaciones_Torres_Portafolio_EN.pdf)
-
-El [inventario público de fuentes](docs/PUBLIC_SOURCE_INVENTORY.json) registra los archivos incorporados en esta edición. No incluye procedencia interna de clientes ni configuración del proveedor de alojamiento.
-
-## English
-
-Explore nine detailed development stories and six functional rule labs, with 34 direct-link pages in Spanish and English. Seven stories describe developed functionality, one is a working prototype and one is a documented product thesis and validation plan. This is a count of work cases, not nine customers. Some modules share a platform or order ecosystem.
-
-Each story explains the challenge, what was built, the workflow, an exception, the human decision and the evidenced scope. All interactive examples in this repository are independent local reconstructions with fictional data. They do not expose customer systems or demonstrate measured revenue, savings, deployments in a particular third-party platform or live production integrations.
-
-[Open the English catalogue](https://demo.automatizacionestorres.com/en) or [try the six original labs](https://demo.automatizacionestorres.com/en/lab). Run the Node commands above to serve the static files and check 69 tests plus the route validator. The simulations work without external AI or a business backend. Optional analytics is restricted to approved production HTTPS hosts, requires consent and excludes personal or operational data and form contents.
+This repository preserves an earlier static edition with nine cases and six rule labs. Run the Node.js commands above to preview and test that edition. The local simulations work without an account, external AI or live business systems. Optional analytics stays off locally and requires consent on approved public domains.
 
 ## Derechos / Rights
 
-© 2026 Automatizaciones Torres. Todos los derechos reservados. El acceso público al repositorio permite consultar la demostración; no concede una licencia de reutilización, modificación o distribución del código o del diseño. Para acordar otros usos, contactar a automatizaciones.storres@gmail.com.
+© 2026 Automatizaciones Torres. Todos los derechos reservados. El acceso público permite consultar la demostración. La reutilización, modificación o distribución del código o del diseño requiere autorización. Para otros usos, escribe a automatizaciones.storres@gmail.com. Las fuentes incluidas conservan sus [licencias](dist/assets/fonts).
 
-All rights reserved. Public access permits inspection of the demonstration; it does not grant a licence to reuse, modify or distribute its code or design. Contact automatizaciones.storres@gmail.com to arrange other uses. Bundled font licences remain in their respective files.
+All rights reserved. Public access permits inspection of the demonstration. Reusing, modifying or distributing its code or design requires permission. Contact automatizaciones.storres@gmail.com to arrange other uses. Bundled fonts retain their own licences.
