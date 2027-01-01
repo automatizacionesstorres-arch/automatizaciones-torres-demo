@@ -14,7 +14,7 @@ Las escenas recrean el trabajo con datos ficticios. El estado indica hasta dónd
 
 | Español | English | Qué se decide | Estado del proyecto |
 |---|---|---|---|
-| [Pagos con Bancolombia](https://demo.automatizacionestorres.com/conciliacion-y-pagos) | [School payments](https://demo.automatizacionestorres.com/en/banking-and-payments) | Si faltan datos para identificar un abono, se vuelve a comparar al día siguiente sin repetir el cobro. | Experiencia previa del equipo, integrada después al producto. |
+| [Pagos con Bancolombia](https://demo.automatizacionestorres.com/conciliacion-y-pagos) | [School payments](https://demo.automatizacionestorres.com/en/banking-and-payments) | El sistema identifica a qué estudiante corresponde el pago y actualiza el saldo que ve el colegio. | Experiencia previa del equipo, integrada después al producto. |
 | [Cierre de facturación](https://demo.automatizacionestorres.com/cierre-de-facturacion) | [Month-end billing](https://demo.automatizacionestorres.com/en/billing-reconciliation) | El equipo compara los cobros con las facturas y revisa cuáles faltan o tienen un valor distinto. | En uso en una operación regional. |
 | [Facturas con IA](https://demo.automatizacionestorres.com/facturas-y-revision) | [AI-assisted invoice review](https://demo.automatizacionestorres.com/en/invoice-workflow) | La IA lee la factura del correo. Una persona comprueba los anticipos y el saldo antes de pagar. | Herramienta desarrollada para cuentas por pagar. |
 | [Pedidos desde Slack](https://demo.automatizacionestorres.com/pedidos) | [Orders from Slack](https://demo.automatizacionestorres.com/en/order-operations) | Si se repite una solicitud, el equipo comprueba si ya existe el pedido antes de crearlo otra vez. | Implementado en distribución. |
@@ -28,7 +28,7 @@ Las escenas recrean el trabajo con datos ficticios. El estado indica hasta dónd
 | [Agente de IA para tickets internos](https://demo.automatizacionestorres.com/tickets-con-ia) | [AI for internal support tickets](https://demo.automatizacionestorres.com/en/ai-ticket-resolution) | El agente revisa las facturas solicitadas en Slack. Confirma las existentes, emite las que cumplen las reglas y deriva las excepciones con su historial. | Experiencia previa del equipo. |
 | [Órbita, asistente de IA](https://demo.automatizacionestorres.com/asistente-de-ia) | [Órbita, our AI assistant](https://demo.automatizacionestorres.com/en/ai-assistant) | Órbita pregunta qué quieres cambiar y prepara un resumen. Tú lo revisas y decides si lo compartes. | Asistente disponible en la web de AT. |
 
-Los ejemplos se pueden recorrer sin hacer pagos, despachar pedidos ni enviar documentos. Si ajustas la calculadora, obtendrás una estimación a partir de tus tiempos y tu volumen de trabajo. El valor equivalente del tiempo no garantiza un ahorro de dinero.
+Los ejemplos se pueden recorrer sin hacer pagos, despachar pedidos ni enviar documentos. Cuando hay cifras, la ficha indica qué se midió y qué se estimó. El valor del tiempo recuperado no equivale a un ahorro de dinero comprobado.
 
 ## Edición local
 
@@ -64,7 +64,7 @@ Los ejemplos locales usan datos ficticios y funcionan sin acceder a sistemas de 
 
 We build custom software, integrate systems and automate tasks with AI, from design to rollout. If you only need guidance, you can [hire us for consulting alone](https://automatizacionestorres.com/en/developments#consultoria). Your team can implement the resulting plan in-house.
 
-The table above links to thirteen illustrated walkthroughs in Spanish and English. Follow a payment, order or report from the first request to the decision that needs a person. The examples use fictional data. The calculator estimates the value of staff time using the inputs you choose. Actual cash savings depend on your operation.
+The table above links to thirteen illustrated walkthroughs in Spanish and English. Follow a payment, order or report from the first request to the decision that needs a person. The examples use fictional data. When figures are available, each story distinguishes reported results from estimates. The value of time saved is not a measure of actual cash savings.
 
 The school payment example draws on the team’s previous work. The billing, distribution, order tracking and inventory examples illustrate systems used in day-to-day operations. The wholesale portal and online store were published. The invoice review and dashboard tools were developed for their respective teams. Financial planning and trip settlement are still in development. The report review is a working demo. Órbita is available on AT’s website, where you can review your brief before sharing it.
 
