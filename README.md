@@ -2,11 +2,13 @@
 
 [Portafolio en español](https://automatizacionestorres.com/desarrollos) · [Portfolio in English](https://automatizacionestorres.com/en/developments) · [English guide](#english-guide)
 
-Una familia pagó la mensualidad y el colegio aún la ve pendiente. ¿Cómo identificar el abono sin volver a cobrar? Ese es uno de los doce recorridos de [Automatizaciones Torres](https://github.com/automatizacionesstorres-arch). En cada uno puedes avanzar paso a paso, pausar la animación y ver qué resuelve el software y cuándo interviene una persona.
+Desarrollamos e implementamos software a medida, integramos sistemas y automatizamos tareas con IA. También puedes contratar [solo la asesoría tecnológica](https://automatizacionestorres.com/desarrollos#consultoria) y llevar el plan de mejoras a tu equipo.
+
+Una familia pagó la mensualidad y el colegio aún la ve pendiente. ¿Cómo identificar el abono sin volver a cobrar? Ese es uno de los trece recorridos de [Automatizaciones Torres](https://github.com/automatizacionesstorres-arch). En cada uno puedes avanzar paso a paso, pausar la animación y ver qué resuelve el software y cuándo interviene una persona.
 
 **Para explorar el portafolio actual**, abre cualquiera de los enlaces de la tabla. **Para ejecutar los ejemplos de este repositorio**, ve a la [edición local](#edición-local). El código disponible aquí corresponde a una edición anterior.
 
-## Doce recorridos
+## Trece recorridos
 
 Las escenas recrean el trabajo con datos ficticios. El estado indica hasta dónde llegó el proyecto original. Hay experiencias previas de integrantes del equipo, herramientas propias y desarrollos en curso. Varios recorridos pueden pertenecer a la misma operación.
 
@@ -23,6 +25,7 @@ Las escenas recrean el trabajo con datos ficticios. El estado indica hasta dónd
 | [Saldo de cada viaje](https://demo.automatizacionestorres.com/transporte-y-liquidacion) | [Trip balances](https://demo.automatizacionestorres.com/en/transport-settlement) | El responsable descuenta los anticipos y revisa qué comprobante falta para autorizar el saldo. | En desarrollo y validación. |
 | [Pedidos pendientes](https://demo.automatizacionestorres.com/tableros-operativos) | [Open orders by owner](https://demo.automatizacionestorres.com/en/operational-dashboards) | El tablero muestra quién atiende cada pedido y qué le falta para avanzar. | Herramienta desarrollada por el equipo. |
 | [Corrección de informes](https://demo.automatizacionestorres.com/expedientes) | [Report corrections](https://demo.automatizacionestorres.com/en/document-review) | Pidieron abril y llegó mayo. El revisor conserva ambos archivos y solo puede aprobar la corrección vigente. | Demostración funcional. |
+| [Agente de IA para tickets internos](https://demo.automatizacionestorres.com/tickets-con-ia) | [AI for internal support tickets](https://demo.automatizacionestorres.com/en/ai-ticket-resolution) | El agente revisa las facturas solicitadas en Slack. Confirma las existentes, emite las que cumplen las reglas y deriva las excepciones con su historial. | Experiencia previa del equipo. |
 | [Órbita, asistente de IA](https://demo.automatizacionestorres.com/asistente-de-ia) | [Órbita, our AI assistant](https://demo.automatizacionestorres.com/en/ai-assistant) | Órbita pregunta qué quieres cambiar y prepara un resumen. Tú lo revisas y decides si lo compartes. | Asistente disponible en la web de AT. |
 
 Los ejemplos se pueden recorrer sin hacer pagos, despachar pedidos ni enviar documentos. Si ajustas la calculadora, obtendrás una estimación a partir de tus tiempos y tu volumen de trabajo. El valor equivalente del tiempo no garantiza un ahorro de dinero.
@@ -59,7 +62,9 @@ Los ejemplos locales usan datos ficticios y funcionan sin acceder a sistemas de 
 
 ## English guide
 
-The table above links to twelve illustrated walkthroughs in Spanish and English. Follow a payment, order or report from the first request to the decision that needs a person. The examples use fictional data. The calculator estimates the value of staff time using the inputs you choose. Actual cash savings depend on your operation.
+We build custom software, integrate systems and automate tasks with AI, from design to rollout. If you only need guidance, you can [hire us for consulting alone](https://automatizacionestorres.com/en/developments#consultoria). Your team can implement the resulting plan in-house.
+
+The table above links to thirteen illustrated walkthroughs in Spanish and English. Follow a payment, order or report from the first request to the decision that needs a person. The examples use fictional data. The calculator estimates the value of staff time using the inputs you choose. Actual cash savings depend on your operation.
 
 The school payment example draws on the team’s previous work. The billing, distribution, order tracking and inventory examples illustrate systems used in day-to-day operations. The wholesale portal and online store were published. The invoice review and dashboard tools were developed for their respective teams. Financial planning and trip settlement are still in development. The report review is a working demo. Órbita is available on AT’s website, where you can review your brief before sharing it.
 
